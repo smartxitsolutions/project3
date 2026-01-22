@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="greeting">Welcome!</h1>
+    </header>
+
+    <div class="input-container">
+        <input type="text" id="userName" placeholder="Enter your name">
+        <button onclick="updateGreeting()">Greet Me</button>
+    </div>
+
+    <div class="box-container">
+        <!-- The data-color attribute stores the target color for JS -->
+        <div class="box white" onclick="changeBoxColor(this, 'red')">red</div>
+        <div class="box white" onclick="changeBoxColor(this, 'blue')">blue</div>
+        <div class="box white" onclick="changeBoxColor(this, 'green')">green</div>
+        <div class="box white" onclick="changeBoxColor(this, 'yellow')">yellow</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
